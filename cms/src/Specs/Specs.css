@@ -1,0 +1,42 @@
+.specs-section {
+  padding: 50px 20px;
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: rgba(249, 249, 249, 0.95);
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+.specs-section h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.mustang-specs-img {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+.specs-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0 auto 20px;
+  text-align: left;
+  max-width: 500px;
+}
+
+.specs-list li {
+  font-size: 1.1rem;
+  margin: 8px 0;
+}
+
+.specs-note {
+  font-size: 1rem;
+  font-style: italic;
+  color: #555;
+  margin-top: 20px;
+}

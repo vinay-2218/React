@@ -1,0 +1,27 @@
+import {BrowserRouter,Routes,Route} from "react-router-dom";
+import Landing from "../Landing/Landing";
+import Login from "../Login/Login";
+import Register from "../Register/Register";
+import Home from "../Home/Home";
+import About from "../About/About";
+import Specs from "../Specs/Specs";
+import Models from "../Models/Models";
+
+ 
+export default function Link(){
+  return(
+    <>
+    <BrowserRouter>
+    <Routes>
+        <Route path="/" element={<Landing/>}/>
+        <Route path="/login" element={<Login/>}/> 
+        <Route path="/register" element={<Register/>}/>
+        <Route path="/home" element={<Home/>}/>
+        <Route path="/about" element={<About/>}/>
+        <Route path="/specs" element={<Specs/>}/>
+        <Route path="/models" element={<Models/>}/>
+        </Routes>
+        </BrowserRouter>
+    </>
+  )
+}

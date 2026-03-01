@@ -1,0 +1,39 @@
+#home {
+  min-height: 100vh;
+  background: 
+    rgba(0,0,0,0.6)
+    url("https://w0.peakpx.com/wallpaper/56/634/HD-wallpaper-1969-mach-i-mustang-ford.jpg")
+    center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+#home .content {
+  max-width: 800px;
+}
+
+#home h2 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+#home p {
+  margin-bottom: 15px;
+}
+
+#home .subtext {
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+#home .ex-content {
+  text-align: left;
+}
+
+#home ul {
+  padding-left: 20px;
+}

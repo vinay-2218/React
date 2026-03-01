@@ -1,0 +1,22 @@
+.img {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.img::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url(https://w0.peakpx.com/wallpaper/56/634/HD-wallpaper-1969-mach-i-mustang-ford.jpg) center/cover;
+  filter: blur(8px);
+  z-index: -1;
+}
+.img h2 {
+  margin-top: 30px;
+}
